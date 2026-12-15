@@ -190,29 +190,6 @@
             transform: translateY(-2px);
         }
 
-        .btn-github-project {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(255, 255, 255, 0.05);
-            color: #dddddd;
-            font-weight: 600;
-            font-size: 0.88rem;
-            padding: 10px 20px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 50px;
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-
-        .btn-github-project:hover {
-            background: #ffffff;
-            color: #000000;
-            border-color: #ffffff;
-            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
-            transform: translateY(-2px);
-        }
-
         .projects-section {
             display: flex;
             flex-direction: column;
@@ -570,7 +547,7 @@
             .project-block { padding: 25px; }
             .screenshots-grid { justify-content: center; }
             .project-actions { flex-direction: column; width: 100%; }
-            .btn-action, .btn-github-project { width: 100%; justify-content: center; }
+            .btn-action { width: 100%; justify-content: center; }
         }
     </style>
 </head>
@@ -594,7 +571,7 @@
         <div class="hero-screen">
             <section class="hero">
                 <h1 class="hero-title">ReplaceX</h1>
-                <div class="hero-version">ReplaceX 0.9.9 pred-reliase</div>
+                <div class="hero-version">ReplaceX 0.9.7 fix02_beta</div>
 
                 <!-- Ссылка на скачивание -->
                 <a href="https://majestic-mods.ru/load/soft/replacex_0_9_0_beta/14-1-0-192" target="_blank" class="btn-download">
@@ -608,11 +585,11 @@
             <article class="project-block featured">
                 <div class="project-header">
                     <h2 class="project-title">ReplaceX</h2>
-                    <span class="badge">ВЕРСИЯ 0.9.9</span>
+                    <span class="badge">ВЕРСИЯ 0.9.7 (BETA)</span>
                 </div>
 
                 <p class="project-desc">
-                    <strong>ReplaceX</strong> — программа для автоматической установки редуксов (<code>update.rpf</code>), ган-паков (<code>patchday</code>), своих модов, бронежилетов, а также звуков (<code>Resident.rpf</code> и/или <code>weapons_player.rpf</code>). Создана специально для пользователей <strong>Rockstar Games Launcher</strong>, включая популярные мультиплеерные клиенты <strong>Alt:V</strong> и <strong>RageMP</strong>.
+                    <strong>ReplaceX</strong> — программа для автоматической установки редуксов (<code>update.rpf</code>), ган-паков (<code>patchday</code>), замененок, бронежилетов, а также звуков (<code>Resident.rpf</code> и/или <code>weapons_player.rpf</code>). Создана специально для пользователей <strong>Rockstar Games Launcher (GTA V Legacy)</strong>, включая популярные мультиплеерные клиенты <strong>Alt:V</strong> и <strong>RageMP</strong>.
                 </p>
 
                 <div class="project-actions">
@@ -637,19 +614,23 @@
                 <div class="screenshots-grid">
                     <div class="trapezoid-card">
                         <div class="card-window-bar"><span class="dot red"></span><span class="dot"></span><span class="dot"></span></div>
-                        <div class="card-img-wrapper"><img src="https://i.imgur.com/UQACsEr.png" alt="ReplaceX 1"></div>
+                        <div class="card-img-wrapper"><img src="https://i.imgur.com/Bclf50D.png" alt="ReplaceX 1"></div>
                     </div>
                     <div class="trapezoid-card">
                         <div class="card-window-bar"><span class="dot red"></span><span class="dot"></span><span class="dot"></span></div>
-                        <div class="card-img-wrapper"><img src="https://i.imgur.com/6ejsQGk.png" alt="ReplaceX 2"></div>
+                        <div class="card-img-wrapper"><img src="https://i.imgur.com/sXD1kvJ.png" alt="ReplaceX 2"></div>
                     </div>
                     <div class="trapezoid-card">
                         <div class="card-window-bar"><span class="dot red"></span><span class="dot"></span><span class="dot"></span></div>
-                        <div class="card-img-wrapper"><img src="https://i.imgur.com/trBJYCB.png" alt="ReplaceX 3"></div>
+                        <div class="card-img-wrapper"><img src="https://i.imgur.com/POVqd3s.png" alt="ReplaceX 3"></div>
                     </div>
                     <div class="trapezoid-card">
                         <div class="card-window-bar"><span class="dot red"></span><span class="dot"></span><span class="dot"></span></div>
-                        <div class="card-img-wrapper"><img src="https://i.imgur.com/4yA6t5o.png" alt="ReplaceX 4"></div>
+                        <div class="card-img-wrapper"><img src="https://i.imgur.com/2WB4TV5.png" alt="ReplaceX 4"></div>
+                    </div>
+                    <div class="trapezoid-card">
+                        <div class="card-window-bar"><span class="dot red"></span><span class="dot"></span><span class="dot"></span></div>
+                        <div class="card-img-wrapper"><img src="https://i.imgur.com/ByaVM0U.png" alt="ReplaceX 5"></div>
                     </div>
                 </div>
             </article>
@@ -802,7 +783,6 @@
                 });
             });
 
-            // Закрытие модалок по клику на фон
             document.querySelectorAll('.modal-overlay').forEach(overlay => {
                 overlay.addEventListener('click', (e) => {
                     if (e.target === overlay) {
