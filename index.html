@@ -382,60 +382,6 @@
             color: #ff1a40;
         }
 
-        .form-group {
-            margin-bottom: 20px;
-            text-align: left;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: #cccccc;
-            margin-bottom: 8px;
-        }
-
-        .form-input, .form-textarea {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 26, 64, 0.3);
-            border-radius: 8px;
-            padding: 12px 15px;
-            color: #ffffff;
-            font-size: 0.95rem;
-            outline: none;
-            transition: border-color 0.3s ease;
-        }
-
-        .form-input:focus, .form-textarea:focus {
-            border-color: #ff1a40;
-            box-shadow: 0 0 10px rgba(255, 26, 64, 0.3);
-        }
-
-        .form-textarea {
-            resize: vertical;
-            min-height: 120px;
-        }
-
-        .btn-submit {
-            width: 100%;
-            background: #ff1a40;
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 1.05rem;
-            padding: 14px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-
-        .btn-submit:hover {
-            background: #ffffff;
-            color: #ff1a40;
-            box-shadow: 0 0 20px #ffffff;
-        }
-
         .status-badge {
             font-size: 0.75rem;
             font-weight: 700;
@@ -593,9 +539,9 @@
                 </p>
 
                 <div class="project-actions">
-                    <button class="btn-action" onclick="openModal('modal-idea')">
+                    <a href="https://t.me/replacexDev" target="_blank" class="btn-action">
                         <i class="fas fa-lightbulb" style="color: #ffaa00;"></i> Предложить идею
-                    </button>
+                    </a>
 
                     <button class="btn-action" onclick="openRoadmapModal()">
                         <i class="fas fa-map-signs" style="color: #ff1a40;"></i> Планы на обновления ReplaceX
@@ -637,33 +583,7 @@
         </div>
     </div>
 
-    <!-- МОДАЛКА 1: Предложить идею -->
-    <div id="modal-idea" class="modal-overlay">
-        <div class="modal-content">
-            <div class="modal-header">
-                <div class="modal-title">Предложить идею</div>
-                <button class="close-modal-btn" onclick="closeModal('modal-idea')">&times;</button>
-            </div>
-            <form action="https://formsubmit.co/ryznexs@mail.ru" method="POST">
-                <input type="hidden" name="_subject" value="Новая идея для ReplaceX с сайта!">
-                <input type="hidden" name="_template" value="table">
-
-                <div class="form-group">
-                    <label>Ваш Никнейм:</label>
-                    <input type="text" name="Nickname" class="form-input" placeholder="Например: Alex_Gamer" required>
-                </div>
-
-                <div class="form-group">
-                    <label>Ваша идея или предложение:</label>
-                    <textarea name="Idea" class="form-textarea" placeholder="Опишите, какую фичу или улучшение вы бы хотели видеть в ReplaceX..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn-submit">Отправить идею</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- МОДАЛКА 2: Планы на обновления ReplaceX -->
+    <!-- МОДАЛКА: Планы на обновления ReplaceX -->
     <div id="modal-roadmap" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -674,7 +594,7 @@
         </div>
     </div>
 
-    <!-- МОДАЛКА 3: Инструкция -->
+    <!-- МОДАЛКА: Инструкция -->
     <div id="modal-instruction" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
